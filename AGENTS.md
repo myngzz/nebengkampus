@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep NebengKampus demo data in app-level React Context only; do not add a backend, and reset all data to its mock state on page reload, as requested.
